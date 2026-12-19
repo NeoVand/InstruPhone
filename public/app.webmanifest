@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "InstruPhone",
+  "short_name": "InstruPhone",
+  "description": "A touch, motion and light instrument.",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#05060d",
+  "background_color": "#05060d",
+  "icons": [
+    {"src":"/192.png","type":"image/png","sizes":"192x192"},
+    {"src":"/512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}
+  ]
+}

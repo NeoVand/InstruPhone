@@ -1,0 +1,19 @@
+Salamander Grand Piano
+Recorded by Alexander Holm on a Yamaha C5 grand piano.
+The collection's notes also credit Markus Fiedler for retuning.
+
+These recordings and their adaptations in this directory are distributed
+under the Creative Commons Attribution 3.0 Unported license (CC BY 3.0).
+https://creativecommons.org/licenses/by/3.0/
+https://creativecommons.org/licenses/by/3.0/legalcode
+
+The source recordings and the original attribution and license are available at
+https://github.com/Tonejs/audio/tree/master/salamander
+https://github.com/Tonejs/audio/blob/master/salamander/README
+
+InstruPhone uses 18 Ogg Vorbis notes from A1 to C6, spaced in minor thirds.
+The file names give the corresponding MIDI note numbers (33 to 84).
+Changes for InstruPhone include trimming lead-in and release, aligning the
+stereo channels for mono playback, adjusting width and levels, smoothing the
+attack and tail, and resampling to 32 kHz signed 16-bit little-endian stereo PCM.
+Each file contains eight seconds with silence after shorter natural decays.

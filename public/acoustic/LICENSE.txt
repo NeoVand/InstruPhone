@@ -1,0 +1,74 @@
+InstruPhone acoustic recordings
+
+These recordings come from VS Chamber Orchestra 2, Community Edition
+by Versilian Studios. They are available under the CC0 1.0 Universal
+public domain dedication. The same dedication applies to these edits.
+
+Recording credits
+Sam Gossner, Versilian Studios
+Simon Dalzell, Ivy Audio
+Sample cutting by Elan Hickler, Soundemote
+
+Library homepage
+https://vis.versilstudios.net/vsco-community.html
+
+Original library revision
+https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e
+
+Upstream dedication
+https://github.com/sgossner/VSCO-2-CE/blob/440300901dfe9275fd84e0b7763af1f8443ae62e/LICENSE
+
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Edits
+
+Stereo channels were preserved. We trimmed the lead-in at each attack,
+removed DC, rolled off sub-bass and upper noise, and gently lifted slow
+bow and flute attacks. We measured pitch from the harmonic spectrum and
+adjusted the sample rate to center each note on equal temperament at
+A4 = 440 Hz. We matched levels, added short edge fades and converted
+each take to four seconds of stereo PCM at 32,000 frames per second.
+Each frame contains left then right signed 16-bit little-endian samples.
+Files contain raw samples with no header.
+
+The number in each filename is its MIDI note. The original library uses
+different octave labels for harp and for the two sustained instruments.
+The last two columns give the approximate start trim in milliseconds
+and the estimated source pitch offset in cents before correction.
+
+File          Original path in the library                          ms   cents
+cello36.pcm   Strings/Cello Section/susvib/susvib_C1_v1_1.wav      554    -0.1
+cello40.pcm   Strings/Cello Section/susvib/susvib_E1_v1_1.wav       72    -3.9
+cello43.pcm   Strings/Cello Section/susvib/susvib_G1_v1_1.wav      190    -1.3
+cello47.pcm   Strings/Cello Section/susvib/susvib_B1_v1_1.wav      234    -1.3
+cello50.pcm   Strings/Cello Section/susvib/susvib_D2_v1_1.wav      190    +1.9
+cello53.pcm   Strings/Cello Section/susvib/susvib_F2_v1_1.wav      207    -0.5
+cello57.pcm   Strings/Cello Section/susvib/susvib_A2_v1_1.wav      150    -0.8
+cello60.pcm   Strings/Cello Section/susvib/susvib_C3_v1_1.wav      107    +0.5
+cello64.pcm   Strings/Cello Section/susvib/susvib_E3_v1_1.wav       40    -2.1
+cello67.pcm   Strings/Cello Section/susvib/susvib_G3_v1_1.wav       45    +0.0
+cello71.pcm   Strings/Cello Section/susvib/susvib_B3_v1_1.wav       72    -0.2
+cello74.pcm   Strings/Cello Section/susvib/susvib_D4_v1_1.wav      182    -0.1
+cello77.pcm   Strings/Cello Section/susvib/susvib_F4_v1_1.wav      185    +0.2
+flute60.pcm   Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav    177    -0.8
+flute64.pcm   Woodwinds/Flute/susvib/LDFlute_susvib_E3_v1_1.wav    112    -0.4
+flute69.pcm   Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav     62    -0.4
+flute72.pcm   Woodwinds/Flute/susvib/LDFlute_susvib_C4_v1_1.wav     20    +0.9
+flute76.pcm   Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav     32    -0.9
+flute81.pcm   Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav     35    -0.6
+flute84.pcm   Woodwinds/Flute/susvib/LDFlute_susvib_C5_v1_1.wav     55    -2.4
+harp38.pcm    Strings/Harp/KSHarp_D2_mf.wav                         40    -8.1
+harp41.pcm    Strings/Harp/KSHarp_F2_mf.wav                         32    -8.3
+harp45.pcm    Strings/Harp/KSHarp_A2_mf.wav                         35    -7.0
+harp48.pcm    Strings/Harp/KSHarp_C3_mf.wav                          0    -2.6
+harp52.pcm    Strings/Harp/KSHarp_E3_mf.wav                         50    -6.5
+harp55.pcm    Strings/Harp/KSHarp_G3_mf.wav                         65    -8.3
+harp59.pcm    Strings/Harp/KSHarp_B3_mf.wav                         32   -12.1
+harp62.pcm    Strings/Harp/KSHarp_D4_mf.wav                         22   -12.2
+harp65.pcm    Strings/Harp/KSHarp_F4_mf.wav                         12    -1.1
+harp69.pcm    Strings/Harp/KSHarp_A4_mf.wav                         17   -11.1
+harp72.pcm    Strings/Harp/KSHarp_C5_mf.wav                         22   -11.0
+harp76.pcm    Strings/Harp/KSHarp_E5_mf.wav                         22    -8.2
+harp79.pcm    Strings/Harp/KSHarp_G5_mf.wav                         17    -5.3
+harp83.pcm    Strings/Harp/KSHarp_B5_mf.wav                         17    -8.4

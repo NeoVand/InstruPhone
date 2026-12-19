@@ -1,0 +1,16 @@
+PRODUCT_NAME = InstruPhone
+PRODUCT_BUNDLE_IDENTIFIER = dev.instruphone.player
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
+IPHONEOS_DEPLOYMENT_TARGET = 17.0
+SUPPORTED_PLATFORMS = iphoneos iphonesimulator
+SUPPORTS_MACCATALYST = NO
+TARGETED_DEVICE_FAMILY = 1
+SWIFT_VERSION = 5.0
+CODE_SIGN_STYLE = Automatic
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon
+INFOPLIST_FILE = InstruPhone/Info.plist
+LD_RUNPATH_SEARCH_PATHS = $(inherited) @executable_path/Frameworks
+
+// Optional machine-specific DEVELOPMENT_TEAM and bundle ID.
+#include? "Local.xcconfig"

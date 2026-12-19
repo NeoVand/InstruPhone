@@ -1,0 +1,192 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00000000000000000000001D /* TideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000D /* TideView.swift */; };
+		00000000000000000000001E /* HandTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000C /* HandTracker.swift */; };
+		00000000000000000000001C /* SmokeTest.js in Resources */ = {isa = PBXBuildFile; fileRef = 00000000000000000000000B /* SmokeTest.js */; };
+		000000000000000000000015 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000001 /* AppDelegate.swift */; };
+		000000000000000000000016 /* InstrumentViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000002 /* InstrumentViewController.swift */; };
+		000000000000000000000017 /* AssetServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000003 /* AssetServer.swift */; };
+		000000000000000000000018 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000004 /* Assets.xcassets */; };
+		000000000000000000000019 /* index.html in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000005 /* index.html */; };
+		00000000000000000000001A /* src in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* src */; };
+		00000000000000000000001B /* public in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000007 /* public */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00000000000000000000000D /* TideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TideView.swift; sourceTree = "<group>"; };
+		00000000000000000000000C /* HandTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandTracker.swift; sourceTree = "<group>"; };
+		00000000000000000000000B /* SmokeTest.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = SmokeTest.js; sourceTree = "<group>"; };
+		000000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		000000000000000000000002 /* InstrumentViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "InstrumentViewController.swift"; sourceTree = "<group>"; };
+		000000000000000000000003 /* AssetServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AssetServer.swift"; sourceTree = "<group>"; };
+		000000000000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		000000000000000000000005 /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "../index.html"; sourceTree = "<group>"; };
+		000000000000000000000006 /* src */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "../src"; sourceTree = "<group>"; };
+		000000000000000000000007 /* public */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "../public"; sourceTree = "<group>"; };
+		000000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		000000000000000000000009 /* InstruPhone.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = "InstruPhone.xcconfig"; sourceTree = "<group>"; };
+		00000000000000000000000A /* InstruPhone.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = "InstruPhone.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		000000000000000000000028 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000029 /* InstruPhone */,
+				00000000000000000000002A /* Web */,
+				000000000000000000000009 /* InstruPhone.xcconfig */,
+				00000000000000000000002B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000029 /* InstruPhone */ = {
+			isa = PBXGroup;
+			children = (000000000000000000000001 /* AppDelegate.swift */, 000000000000000000000002 /* InstrumentViewController.swift */, 000000000000000000000003 /* AssetServer.swift */, 00000000000000000000000D /* TideView.swift */, 00000000000000000000000C /* HandTracker.swift */, 000000000000000000000004 /* Assets.xcassets */, 000000000000000000000008 /* Info.plist */, 00000000000000000000000B /* SmokeTest.js */,);
+			path = InstruPhone;
+			sourceTree = "<group>";
+		};
+		00000000000000000000002A /* Web */ = {
+			isa = PBXGroup;
+			children = (000000000000000000000005 /* index.html */, 000000000000000000000006 /* src */, 000000000000000000000007 /* public */,);
+			name = Web;
+			sourceTree = "<group>";
+		};
+		00000000000000000000002B /* Products */ = {
+			isa = PBXGroup;
+			children = (00000000000000000000000A /* InstruPhone.app */,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000032 /* InstruPhone */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00000000000000000000003D;
+			buildPhases = (
+				000000000000000000000033 /* Sources */,
+				000000000000000000000034 /* Frameworks */,
+				000000000000000000000035 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = InstruPhone;
+			productName = InstruPhone;
+			productReference = 00000000000000000000000A /* InstruPhone.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000036 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					000000000000000000000032 = { CreatedOnToolsVersion = 26.6; ProvisioningStyle = Automatic; };
+				};
+			};
+			buildConfigurationList = 00000000000000000000003C;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base,);
+			mainGroup = 000000000000000000000028;
+			productRefGroup = 00000000000000000000002B;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (000000000000000000000032 /* InstruPhone */,);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000033 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000015 /* AppDelegate.swift */, 000000000000000000000016 /* InstrumentViewController.swift */, 000000000000000000000017 /* AssetServer.swift */, 00000000000000000000001D /* TideView.swift */, 00000000000000000000001E /* HandTracker.swift */,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000034 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000035 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (000000000000000000000018 /* Assets.xcassets */, 000000000000000000000019 /* index.html */, 00000000000000000000001A /* src */, 00000000000000000000001B /* public */, 00000000000000000000001C /* SmokeTest.js */,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000046 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+			};
+			name = Debug;
+		};
+		000000000000000000000047 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				EXCLUDED_SOURCE_FILE_NAMES = SmokeTest.js;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		000000000000000000000048 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000009 /* InstruPhone.xcconfig */;
+			buildSettings = {};
+			name = Debug;
+		};
+		000000000000000000000049 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000009 /* InstruPhone.xcconfig */;
+			buildSettings = {};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00000000000000000000003C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000046 /* Debug */, 000000000000000000000047 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		00000000000000000000003D = {
+			isa = XCConfigurationList;
+			buildConfigurations = (000000000000000000000048 /* Debug */, 000000000000000000000049 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000036 /* Project object */;
+}

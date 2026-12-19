@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -32 64 64" fill="none"><rect x="-32" y="-32" width="64" height="64" fill="#080818"/>
+      <defs>
+        <linearGradient id="petal" x1="0" x2="0" y1="-22" y2="2" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#71eaff"/><stop offset=".52" stop-color="#ad88ff"/><stop offset="1" stop-color="#fc9add"/>
+        </linearGradient>
+      </defs>
+      <g stroke="url(#petal)" stroke-width="1.8">
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(0)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(30)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(60)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(90)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(120)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(150)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(180)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(210)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(240)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(270)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(300)"/>
+        <ellipse rx="6.25" ry="11" cy="-11" transform="rotate(330)"/>
+      </g>
+    </svg>
